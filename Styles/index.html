@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="style.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Coffee Masters</title>
+  </head>
+  <body>
+    <div class="my-page">
+      <h1 class="my-page-banner">
+        <img src="coffee_masters_logo.png" alt="Coffe Cup" />Coffee Masters
+      </h1>
+      <div class="sticky-notes items-note">
+        <h3>ITEMS</h3>
+        <ol >
+          <li class="ordered-items">
+            <div class="food-item">
+              <div class="how-many">1x</div>
+              <div class="food-or-drink">Cappucino
+                <ul>
+                  <li class="extras">Lite foam</li>
+                </ul>
+              </div>
+              <div class="item-price">$3.35</div>
+            </div>
+          </li>
+          <li class="ordered-items">
+            <div class="food-item">
+            <div class="how-many">1x</div>
+              <div class="food-or-drink">Cappucino
+                <ul>
+                  <li class="extras">Lite milk</li>
+                  <li class="extras">Double espresso</li>
+                </ul>
+              </div>
+              <div class="item-price">$3.85</div>
+            </div>
+          </li>
+          <li class="ordered-items">
+            <div class="food-item">
+            <div class="how-many">1x</div>
+              <div class="food-or-drink">Cappucino
+                <ul>
+                  <li class="extras">Butter</li>
+                </ul>
+              </div>
+              <div class="item-price">$2.45</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="sticky-notes name-note">
+        <h3>NAME</h3>
+        <label for="order-name" class="all-label">Name for order</label>
+        <input class="order-name" placeholder="Max Mustermann"/>
+      </div>
+      <div class="sticky-notes payment-note">
+        <h3>PAYMENT</h3>
+        <div class="credit-input">
+          <label for="credit-card" class="all-label">Credit Card</label>
+        <input class="credit-card" placeholder="1234 5678 9012 3456"/>
+        </div>
+        <div class="ccv-input">
+          <label for="ccv-number" class="all-label">CCV Number</label>
+        <input class="ccv-number" placeholder="123"/>
+        </div>
+      </div>
+    </div>
+    <div class="price-calculation">
+        <div class="subtotal-bundle">
+          <div class="subtotal-title">Subtotal:</div>
+          <div class="subtotal-price">$9.65</div>
+        </div>
+        <div class="tax-bundle">
+          <div class="tax-title">Tax:</div>
+          <div class="tax-price">$0.82</div>
+        </div>
+        <div class="total-bundle">
+          <div class="total-title">Total:</div>
+          <div class="total-price">$10.47</div>
+        </div>
+      </div>
+    <div class="place-order">
+        <button class="last-button"><p>Place Order</p></button>
+    </div>
+  </body>
+</html>

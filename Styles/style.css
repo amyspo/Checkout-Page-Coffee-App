@@ -1,0 +1,231 @@
+* {
+    font-family: 'Open Sans', sans-serif;
+    background-color: lightgray;
+    box-sizing: border-box;
+}
+
+h1 { 
+    background-color: rgb(65, 40, 20); 
+    color: rgb(218, 218, 174);
+    font-size: 30px;
+    text-align: center;
+    padding-bottom: 10px;
+    padding-top: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-weight: 100;
+}
+
+h3 {
+    background-color: rgb(204, 177, 159);
+    margin: 0px;
+    color: rgb(65, 40, 20);
+    font-size: medium;
+    font-weight: 100;
+}
+
+img {
+    height: 50px;
+    width: 50px;
+    position: relative;
+    top: 10px;
+}
+
+ol {
+    background-color: rgb(204, 177, 159);
+    list-style: none;
+    padding: 0px;
+}
+
+ul {
+    background-color: rgb(204, 177, 159);
+    list-style: none;
+    padding-left: 0px;
+}
+
+.extras {
+    color: rgb(65, 40, 20);
+}
+
+li {
+    background-color: rgb(204, 177, 159);
+    margin-bottom: 5px;
+}
+
+.sticky-notes {
+    background-color: rgb(204, 177, 159);
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    margin: 50px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.my-page-banner {
+    grid-area: banner;
+}
+
+.items-note {
+    grid-area: left-side;
+}
+
+.name-note {
+    grid-area: right-upper-side;
+}
+
+.payment-note {
+    grid-area: right-lower-side;
+}
+
+.my-page {
+    display: grid;
+    grid-template-areas: 
+    "banner banner"
+    "left-side right-upper-side"
+    "left-side right-lower-side"
+    "left-side ."
+}
+
+.food-item {
+    display: flex;
+    justify-content: space-between;
+}
+
+.ordered-items div {
+    background-color: rgb(204, 177, 159);
+}
+
+.ordered-items {
+    background-color: rgb(204, 177, 159);
+    border-bottom: solid rgb(172, 140, 114);
+}
+
+.ordered-items:last-child {
+    border-bottom: none;
+}
+
+.how-many {
+    flex-grow: 0;
+    padding-right: 10px;
+}
+
+.food-or-drink {
+    flex-grow: 1;
+}
+
+.item-price {
+    flex-grow: 0;
+}
+
+input {
+    background-color: rgb(204, 177, 159);   
+}
+
+.payment-note div {
+    background-color: rgb(204, 177, 159);   
+}
+
+.name-note {
+    position: relative;
+    display: inline-block;
+}
+
+.payment-note {
+    position: relative;
+    display: inline-block;
+}
+
+.order-name {
+    border-color: rgb(172, 140, 114);
+    border-radius: 20px;
+    padding: 8px;
+    margin: 15px;
+}
+
+.credit-card {
+    border-color: rgb(172, 140, 114);
+    border-radius: 20px;
+    padding: 8px;
+    margin: 15px;
+}
+
+.ccv-number {
+    border-color: rgb(172, 140, 114);
+    border-radius: 20px;
+    padding: 8px;
+    margin: 15px;
+}
+
+.all-label {
+    background-color: rgb(204, 177, 159);
+    color: rgb(65, 40, 20);
+    position: absolute;
+    font-size: 10px;
+    left: 40px;
+    padding: 0 2px;
+    padding-top: 10px;
+}
+
+.price-calculation {
+    display: flex;
+    flex-direction: column;
+    margin-left: 25%;
+    margin-right: 25%;
+}
+
+.subtotal-bundle {
+    display: flex;
+    flex-direction: row;
+}
+
+.subtotal-title {
+    flex-grow: 1;
+}
+
+.tax-bundle {
+    display: flex;
+    flex-direction: row;
+}
+
+.tax-title {
+    flex-grow: 1;
+}
+
+.total-bundle {
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.total-title {
+    flex-grow: 1;
+}
+
+button {
+    display: flex;
+    background-color: rgb(172, 140, 114);
+    border: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+    justify-content: center;
+}
+
+button:active {
+    background-color: rgb(204, 177, 159);
+}
+
+.place-order {
+    display: flex;
+}
+
+.last-button {
+    flex-grow: 1;
+}
+
+p {
+    background-color: rgb(172, 140, 114);
+    margin: 5px;
+}
+
